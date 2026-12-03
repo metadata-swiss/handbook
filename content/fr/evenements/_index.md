@@ -27,6 +27,14 @@ Réunion des membres du comité consultatif. Le comité consultatif rassemble le
 {{< /event-card >}}
 
 {{< event-card 
+  title="Formation continue Gestion des données publiques"
+  location="Lausanne"
+  date="10 – 11 juin 2027"
+  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
+>}}
+{{< /event-card >}}
+
+{{< event-card 
   title="Groupe de travail Portail"
   location=""
   date="22.06.2027"
@@ -48,6 +56,14 @@ Réunion des membres du comité consultatif. Le comité consultatif rassemble le
   date="21.09.2027"
 >}}
 Réunion des membres du comité consultatif. Le comité consultatif rassemble les organisations qui utilisent activement la plateforme d'interopérabilité et qui s'intéressent aux développements ultérieurs du projet metadata.swiss. Contactez le [Service d'interopérabilité](mailto:i14y@bfs.admin.ch) pour plus d'informations.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Formation continue Gestion des données publiques"
+  location="Lausanne"
+  date="15 – 16 novembre 2027"
+  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
+>}}
 {{< /event-card >}}
 
 {{< event-card 

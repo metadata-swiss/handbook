@@ -27,6 +27,14 @@ Treffen der Mitglieder des Soundingboards. Im Soundingboard sind Organisationen 
 {{< /event-card >}}
 
 {{< event-card 
+  title="Weiterbildung Gestion des données publiques"
+  location="Lausanne"
+  date="10. – 11.06.2027"
+  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
+>}}
+{{< /event-card >}}
+
+{{< event-card 
   title="AG Portal"
   location=""
   date="22.06.2027"
@@ -51,6 +59,14 @@ Treffen der Mitglieder des Soundingboards. Im Soundingboard sind Organisationen 
 {{< /event-card >}}
 
 {{< event-card 
+  title="Weiterbildung Gestion des données publiques"
+  location="Lausanne"
+  date="15. – 16.11.2027"
+  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
+>}}
+{{< /event-card >}}
+
+{{< event-card 
   title="AG Portal und Sounding Board"
   location=""
   date="Q4"
@@ -64,7 +80,7 @@ Treffen der Arbeitsgruppe Portal sowie Treffen des Sounding Boards. Im Soundingb
 <summary><strong>2026</strong></summary>
 
 ### Q4
-- **23. – 24.11.2026** – [Weiterbildung Gestion des données publiques](https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques)(Lausanne)
+- **23. – 24.11.2026** – [Weiterbildung Gestion des données publiques](https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques) (Lausanne)
 - **13.11.2026** – [13. Forum OGD und 2. Treffen der Local Data Stewards](https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/overview) (EPA, Bern)
 
 ### Q3

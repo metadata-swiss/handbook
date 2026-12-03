@@ -27,6 +27,14 @@ Meeting of the Sounding Board members. The Sounding Board brings together organi
 {{< /event-card >}}
 
 {{< event-card 
+  title="Continuing Education Public Data Management"
+  location="Lausanne"
+  date="June 10 – 11, 2027"
+  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
+>}}
+{{< /event-card >}}
+
+{{< event-card 
   title="Portal Working Group"
   location=""
   date="June 22, 2027"
@@ -48,6 +56,14 @@ Meeting of the Sounding Board members. The Sounding Board brings together organi
   date="September 21, 2027"
 >}}
 Meeting of the Sounding Board members. The Sounding Board brings together organizations that actively use the interoperability platform and are interested in further developments in the metadata.swiss project. Contact the [Interoperability Unit](mailto:i14y@bfs.admin.ch) for more information.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Continuing Education Public Data Management"
+  location="Lausanne"
+  date="November 15 – 16, 2027"
+  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
+>}}
 {{< /event-card >}}
 
 {{< event-card 

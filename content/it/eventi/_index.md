@@ -27,6 +27,14 @@ Riunione dei membri del comitato consultivo. Nel comitato consultivo sono rappre
 {{< /event-card >}}
 
 {{< event-card 
+  title="Formazione continua Gestione dei dati pubblici"
+  location="Losanna"
+  date="10 – 11 giugno 2027"
+  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
+>}}
+{{< /event-card >}}
+
+{{< event-card 
   title="Gruppo di lavoro Portale"
   location=""
   date="22.06.2027"
@@ -48,6 +56,14 @@ Riunione dei membri del comitato consultivo. Nel comitato consultivo sono rappre
   date="21.09.2027"
 >}}
 Riunione dei membri del comitato consultivo. Nel comitato consultivo sono rappresentate organizzazioni che utilizzano attivamente la piattaforma di interoperabilità e che sono interessate agli ulteriori sviluppi del progetto metadata.swiss. Contattare l'[Unità Interoperabilità](mailto:i14y@bfs.admin.ch) per ulteriori informazioni.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Formazione continua Gestione dei dati pubblici"
+  location="Losanna"
+  date="15 – 16 novembre 2027"
+  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
+>}}
 {{< /event-card >}}
 
 {{< event-card 
