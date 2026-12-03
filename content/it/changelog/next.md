@@ -6,7 +6,7 @@ weight: 10
 type: docs
 keywords: [I14Y, Piattaforma di interoperabilità I14Y, IOP, Changelog, Releases, Versioni, Sviluppo software]
 draft: true
-notification: true
+notification: false
 ---
 
 {{<alert title="Language" color="warning">}}
