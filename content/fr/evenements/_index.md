@@ -11,19 +11,51 @@ type: docs
 ## Événements à venir
 
 {{< event-card 
-  title="Formation continue Gestion des données publiques"
-  location="Lausanne"
-  date="23 – 24 novembre 2026"
-  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
->}}
-{{< /event-card >}}
-
-{{< event-card 
   title="Formation continue Gestion des données et données publiques ouvertes"
   location="Haute école spécialisée bernoise (BFH), Berne"
   date="21 – 23 janvier 2027"
   link="https://www.bfh.ch/de/aktuell/fachveranstaltungen/weiterbildung-data-management-open-government-data/"
 >}}
+{{< /event-card >}}
+
+{{< event-card 
+  title="Comité consultatif"
+  location="En ligne"
+  date="23.03.2027"
+>}}
+Réunion des membres du comité consultatif. Le comité consultatif rassemble les organisations qui utilisent activement la plateforme d'interopérabilité et qui s'intéressent aux développements ultérieurs du projet metadata.swiss. Contactez le [Service d'interopérabilité](mailto:i14y@bfs.admin.ch) pour plus d'informations.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Groupe de travail Portail"
+  location=""
+  date="22.06.2027"
+>}}
+Réunion du Groupe de travail Portail. Le groupe de travail s'adresse à tous ceux qui publient des données publiques ouvertes via le portail opendata.swiss. Contactez le [Service d'interopérabilité](mailto:opendata@bfs.admin.ch) pour plus d'informations.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Comité consultatif"
+  location=""
+  date="22.06.2027"
+>}}
+Réunion des membres du comité consultatif. Le comité consultatif rassemble les organisations qui utilisent activement la plateforme d'interopérabilité et qui s'intéressent aux développements ultérieurs du projet metadata.swiss. Contactez le [Service d'interopérabilité](mailto:i14y@bfs.admin.ch) pour plus d'informations.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Comité consultatif"
+  location=""
+  date="21.09.2027"
+>}}
+Réunion des membres du comité consultatif. Le comité consultatif rassemble les organisations qui utilisent activement la plateforme d'interopérabilité et qui s'intéressent aux développements ultérieurs du projet metadata.swiss. Contactez le [Service d'interopérabilité](mailto:i14y@bfs.admin.ch) pour plus d'informations.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Groupe de travail Portail et Comité consultatif"
+  location=""
+  date="Q4"
+>}}
+Réunion du Groupe de travail Portail ainsi que réunion du Comité consultatif. Le comité consultatif rassemble les organisations qui utilisent activement la plateforme d'interopérabilité et qui s'intéressent aux développements ultérieurs du projet metadata.swiss. Contactez le [Service d'interopérabilité](mailto:i14y@bfs.admin.ch) pour plus d'informations.
 {{< /event-card >}}
 
 ## Événements passés
@@ -32,6 +64,7 @@ type: docs
 <summary><strong>2026</strong></summary>
 
 ### Q4
+- **23. – 24.11.2026** – [Formation continue Gestion des données publiques](https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques) (Lausanne)
 - **13.11.2026** – [13e Forum OGD et 2e rencontre des Local Data Stewards](https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/overview) (EPA, Berne)
 
 ### Q3
@@ -62,7 +95,7 @@ type: docs
 - **05. – 07.11.2025** – Journées suisses de la statistique
 
 ### Q3
-- **21.10.2025** – Journée de formation pour les Local Data Stewards
+- **21.10.2025** – Journée de formation pour les Local Data Stewards de l'administration publique
 - **02.09.2025** – [Swiss Data Space Forum](https://forum.swissdataalliance.ch) sur le campus HSLU Rotkreuz
 - **21.08.2025** – Présentation I14Y lors de la formation continue Data Management et Open Government Data de la Haute école spécialisée bernoise (BFH)
 - **09.07.2025** – Rencontre des Local Data Stewards

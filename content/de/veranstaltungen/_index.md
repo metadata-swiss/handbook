@@ -11,14 +11,6 @@ type: docs
 ## Kommende Veranstaltungen
 
 {{< event-card 
-  title="Weiterbildung Gestion des données publiques"
-  location="Lausanne"
-  date="23. – 24. November 2026"
-  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
->}}
-{{< /event-card >}}
-
-{{< event-card 
   title="Weiterbildung Data Management & Open Government Data"
   location="Berner Fachhochschule (BFH), Bern"
   date="21. – 23. Januar 2027"
@@ -28,7 +20,7 @@ type: docs
 
 {{< event-card 
   title="Sounding Board"
-  location=""
+  location="Online"
   date="23.03.2027"
 >}}
 Treffen der Mitglieder des Soundingboards. Im Soundingboard sind Organisationen vertreten, die die Interoperabilitätsplattform aktiv nutzen und die sich für die Weiterentwicklungen im Projekt metadata.swiss interessieren. Kontaktieren Sie das [Kompetenzzentrum Datenbewirtschaftung](mailto:i14y@bfs.admin.ch) für weitere Informationen.
@@ -72,6 +64,7 @@ Treffen der Arbeitsgruppe Portal sowie Treffen des Sounding Boards. Im Soundingb
 <summary><strong>2026</strong></summary>
 
 ### Q4
+- **23. – 24.11.2026** – [Weiterbildung Gestion des données publiques](https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques)(Lausanne)
 - **13.11.2026** – [13. Forum OGD und 2. Treffen der Local Data Stewards](https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/overview) (EPA, Bern)
 
 ### Q3

@@ -11,19 +11,51 @@ type: docs
 ## Upcoming Events
 
 {{< event-card 
-  title="Continuing Education Public Data Management"
-  location="Lausanne"
-  date="November 23 – 24, 2026"
-  link="https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques"
->}}
-{{< /event-card >}}
-
-{{< event-card 
   title="Continuing Education Data Management & Open Government Data"
   location="Bern University of Applied Sciences (BFH), Bern"
   date="January 21 – 23, 2027"
   link="https://www.bfh.ch/de/aktuell/fachveranstaltungen/weiterbildung-data-management-open-government-data/"
 >}}
+{{< /event-card >}}
+
+{{< event-card 
+  title="Sounding Board"
+  location="Online"
+  date="March 23, 2027"
+>}}
+Meeting of the Sounding Board members. The Sounding Board brings together organizations that actively use the interoperability platform and are interested in further developments in the metadata.swiss project. Contact the [Interoperability Unit](mailto:i14y@bfs.admin.ch) for more information.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Portal Working Group"
+  location=""
+  date="June 22, 2027"
+>}}
+Meeting of the Portal Working Group. The working group is aimed at all those who publish Open Government Data via the opendata.swiss portal. Contact the [Interoperability Unit](mailto:opendata@bfs.admin.ch) for more information.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Sounding Board"
+  location=""
+  date="June 22, 2027"
+>}}
+Meeting of the Sounding Board members. The Sounding Board brings together organizations that actively use the interoperability platform and are interested in further developments in the metadata.swiss project. Contact the [Interoperability Unit](mailto:i14y@bfs.admin.ch) for more information.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Sounding Board"
+  location=""
+  date="September 21, 2027"
+>}}
+Meeting of the Sounding Board members. The Sounding Board brings together organizations that actively use the interoperability platform and are interested in further developments in the metadata.swiss project. Contact the [Interoperability Unit](mailto:i14y@bfs.admin.ch) for more information.
+{{< /event-card >}}
+
+{{< event-card 
+  title="Portal Working Group and Sounding Board"
+  location=""
+  date="Q4"
+>}}
+Meeting of the Portal Working Group as well as meeting of the Sounding Board. The Sounding Board brings together organizations that actively use the interoperability platform and are interested in further developments in the metadata.swiss project. Contact the [Interoperability Unit](mailto:i14y@bfs.admin.ch) for more information.
 {{< /event-card >}}
 
 ## Past Events
@@ -32,6 +64,7 @@ type: docs
 <summary><strong>2026</strong></summary>
 
 ### Q4
+- **23. – 24.11.2026** – [Continuing Education Public Data Management](https://execed.unil.ch/formation-continue/gestion-des-donnees-publiques) (Lausanne)
 - **13.11.2026** – [13th OGD Forum and 2nd Meeting of Local Data Stewards](https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/overview) (EPA, Berne)
 
 ### Q3
@@ -62,7 +95,7 @@ type: docs
 - **05. – 07.11.2025** – Swiss Statistics Days
 
 ### Q3
-- **21.10.2025** – Training Day for Local Data Stewards
+- **21.10.2025** – Training Day for Local Data Stewards of Public Administration
 - **02.09.2025** – [Swiss Data Space Forum](https://forum.swissdataalliance.ch) at the HSLU Rotkreuz campus
 - **21.08.2025** – I14Y presentation during the continuing education Data Management and Open Government Data at the Bern University of Applied Sciences (BFH)
 - **09.07.2025** – Local Data Stewards Meeting
