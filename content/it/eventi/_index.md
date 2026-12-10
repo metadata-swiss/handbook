@@ -27,6 +27,14 @@ Riunione dei membri del comitato consultivo. Nel comitato consultivo sono rappre
 {{< /event-card >}}
 
 {{< event-card 
+  title="Forum OGD"
+  location="Bern"
+  date="24.05.2027"
+  link="https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/overview"
+>}}
+{{< /event-card >}}
+
+{{< event-card 
   title="Formazione continua Gestione dei dati pubblici"
   location="Losanna"
   date="10 – 11 giugno 2027"

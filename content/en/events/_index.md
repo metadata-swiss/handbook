@@ -27,6 +27,14 @@ Meeting of the Sounding Board members. The Sounding Board brings together organi
 {{< /event-card >}}
 
 {{< event-card 
+  title="Forum OGD"
+  location="Bern"
+  date="May 24, 2027"
+  link="https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/overview"
+>}}
+{{< /event-card >}}
+
+{{< event-card 
   title="Continuing Education Public Data Management"
   location="Lausanne"
   date="June 10 – 11, 2027"

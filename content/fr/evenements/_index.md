@@ -27,6 +27,14 @@ Réunion des membres du comité consultatif. Le comité consultatif rassemble le
 {{< /event-card >}}
 
 {{< event-card 
+  title="Forum OGD"
+  location="Bern"
+  date="24.05.2027"
+  link="https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/overview"
+>}}
+{{< /event-card >}}
+
+{{< event-card 
   title="Formation continue Gestion des données publiques"
   location="Lausanne"
   date="10 – 11 juin 2027"

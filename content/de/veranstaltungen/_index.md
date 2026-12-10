@@ -27,6 +27,14 @@ Treffen der Mitglieder des Soundingboards. Im Soundingboard sind Organisationen 
 {{< /event-card >}}
 
 {{< event-card 
+  title="Forum OGD"
+  location="Bern"
+  date="24.05.2027"
+  link="https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/overview"
+>}}
+{{< /event-card >}}
+
+{{< event-card 
   title="Weiterbildung Gestion des données publiques"
   location="Lausanne"
   date="10. – 11.06.2027"
