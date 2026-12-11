@@ -5,6 +5,7 @@ translationKey: organisations
 weight: 20
 type: docs
 keywords: [I14Y, Interoperabilitätsplattform, Organisation, Agency, Zugang, Publikation, Publizieren, Datenveröffentlichung]
+draft: true
 ---
 
 Auf der Interoperabilitätsplattform I14Y stellen unterschiedliche Akteure Metadaten zu ihren Daten, elektronischen Schnittstellen und Behördenleistungen sowie zu ihren Konzepten bereit. Dazu gehören Behörden aller föderalen Ebenen, öffentliche Institutionen, Hochschulen, Unternehmen etc. Im Folgenden werden diese Akteure als Organisationen bezeichnet.
