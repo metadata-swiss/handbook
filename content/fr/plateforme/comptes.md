@@ -19,10 +19,10 @@ Procédure à suivre:
 
 ```mermaid
 flowchart TD
-    user(fa:fa-user-circle \nL'utilisateur crée une identité numérique (CH-Login, p. ex.). \nL'authentification à deux facteurs est activée.)
-    account(fa:fa-user-plus \nL'administrateur I14Y octroie les droits de lecture/écriture.)
-    code(fa:fa-file-text \nL'utilisateur reçoit un code par e-mail. \nCe code permet d'associer l'identité au compte I14Y.)
-    i14y(fa:fa-database \nL'utilisateur peut accéder à la zone interne de l'unité administrative sur la plateforme d'interopérabilité I14Y.)
+    user("fa:fa-user-circle \nL'utilisateur crée une identité numérique (CH-Login, p. ex.). \nL'authentification à deux facteurs est activée.")
+    account("fa:fa-user-plus \nL'administrateur I14Y octroie les droits de lecture/écriture.")
+    code("fa:fa-file-text \nL'utilisateur reçoit un code par e-mail. \nCe code permet d'associer l'identité au compte I14Y.")
+    i14y("fa:fa-database \nL'utilisateur peut accéder à la zone interne de l'unité administrative sur la plateforme d'interopérabilité I14Y.")
 
 user-->account
 account-->code
