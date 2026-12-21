@@ -13,6 +13,73 @@ Möchten Sie über neue Funktionen und Angebote auf der Interoperabilitätsplatt
 
 {{</alert>}}
 
+## Zum Ende der Projektphase von I14Y: ein Rückblick und ein Ausblick
+*21.12.2026*
+
+Das Jahr neigt sich dem Ende zu. Mit ihm läuft auch das Programm Nationale Datenbewirtschaftung aus – und damit die Projektphase der Interoperabilitätsplattform I14Y. In den vergangenen gut fünf Jahren haben wir die Plattform Schritt für Schritt aufgebaut. Heute ist sie ein zentrales Werkzeug für die Inventarisierung und Harmonisierung von Daten in der öffentlichen Verwaltung. Auch nach Projektende bleibt I14Y bestehen. Der Betrieb ist gesichert. Die Plattform soll weiter intensiv genutzt werden.
+
+Der Aufbau der Interoperabilitätsplattform gelang vor allem dank Ihnen: Rund um die Plattform ist eine Gemeinschaft von Menschen aus verschiedensten Ämtern und Organisationen entstanden, die sich für eine professionelle Dokumentation und die organisationsübergreifende Harmonisierung öffentlicher Daten engagieren. Herzlichen Dank dafür! Unser Dank gilt auch den Mitarbeitenden des Bundesamts für Informatik und Telekommunikation (BIT) und des Bundesamts für Statistik (BFS), die I14Y gemeinsam konzipiert, entwickelt und betreut haben. Im ersten Teil dieses Newsmails blicken wir auf die gut fünfjährige Geschichte der Plattform zurück.
+
+Gleichzeitig arbeiten wir bereits an der zukünftigen Plattform: Im Projekt metadata.swiss werden I14Y und opendata.swiss zu einer umfassenden nationalen Metadaten-Plattform zusammengeführt. Der zweite Beitrag gibt einen Überblick über den Stand der Arbeiten und die nächsten Schritte. Dieses Newsmail wird den Übergang begleiten: Wir berichten über neue Funktionen, spannende Datensätze und Konzepte sowie über Veranstaltungen – wenn auch möglicherweise künftig unter einem neuen Namen.
+
+Die Plattform ist ein Werkzeug. Im Zentrum stehen die darauf dokumentierten Daten. Das BFS hat sein Angebot an Konzepten – an grundlegenden Definitionen für Datenelemente – deutlich erweitert. Die öffentlich publizierten Konzepte stehen auch anderen Organisationen zur Verfügung. Damit diese vertrauenswürdigen Informationen gut genutzt werden, haben wir einen speziellen Zugang für KI-Anwendungen geschaffen. Mehr dazu erfahren Sie in den weiteren Abschnitten dieses Newsmails.
+
+Ich wünsche Ihnen eine spannende Lektüre. Und ich möchte mich herzlich bei Ihnen bedanken für die gute Zusammenarbeit in all den Jahren – für Ihr Vertrauen, Ihre Rückmeldungen und Ihr Engagement. Mit Zuversicht und Freude blicken wir auf das Folgeprojekt metadata.swiss und auf die gemeinsame Zukunft. Wir freuen uns darauf, diesen Weg weiterhin mit Ihnen zu gehen.
+
+_Frank Schubert, Sektionschef Kompetenzzentrum Datenbewirtschaftung und Basisdienste beim Bundesamt für Statistik (BFS)_
+
+## Fünf Jahre I14Y
+*21.12.2026*
+
+Keine Doppelspurigkeiten bei der Datenerhebung – das forderte eine Motion, die das eidgenössische Parlament im Jahr 2017 angenommen hat. Zwei Jahre später beauftragte der Bundesrat das BFS, die Mehrfachnutzung von Daten nach dem Once-Only-Prinzip voranzutreiben. Zu diesem Zweck wurde das Programm Nationale Datenbewirtschaftung (NaDB) geschaffen. Eines der Projekte war der Aufbau einer Plattform als Hilfsmittel für die Inventarisierung und die semantische Harmonisierung von Daten.
+
+Bald darauf begann ein Team mit der Konzeption der Interoperabilitätsplattform I14Y. Dabei konnte es auf einer amtsinternen Datenverwaltungsplattform aufbauen. Ziel war, Datenbestände systematisch zu inventarisieren und ihre Strukturen detailliert zu beschreiben – als Grundlage für Harmonisierungs- und Standardisierungsarbeiten. Im Sommer 2021 ging die erste Version von I14Y online; seither wurde die Plattform Schritt für Schritt ausgebaut. Mitte 2023 verlängerte der Bundesrat das Programm NaDB bis Ende 2026. Die Arbeit an der Interoperabilitätsplattform konnte fortgesetzt werden.
+
+I14Y wurde gemeinsam vom BFS und vom BIT agil entwickelt: Das Team beschrieb Funktionen, setzte sie um und prüfte sie. Was sich bewährte, wurde weiterentwickelt; anderes wurde angepasst oder verworfen. Schritte und Prioritäten wurden laufend neu festgelegt. Diese damals für den Bund eher neue Arbeitsweise schuf Raum für Innovation, erforderte aber auch einen Lern- und Veränderungsprozess. Um Abhängigkeiten zu reduzieren und die Entwicklung von Funktionalitäten für die ganze Verwaltung zu beschleunigen, wurde I14Y im Laufe der Zeit vom Datenkatalog des BFS technisch abgekoppelt. Der folgende Wechsel in die Public Cloud war Neuland und nahm viel Zeit in Anspruch. Er trug jedoch dazu bei, die Entwicklung zu vereinfachen und die Stabilität der Plattform zu erhöhen. Zum Projektende sind alle vom EMBAG geforderten Funktionen umgesetzt. Der Quellcode wurde, wie gesetzlich vorgesehen, als Open-Source-Software veröffentlicht. Und mit LINDAS, dem Linked-Data-Dienst der Eidgenossenschaft, ist eine enge Zusammenarbeit entstanden.
+
+In gut fünf Jahren hat sich I14Y zu einem zentralen Werkzeug für die Inventarisierung und Harmonisierung von Daten entwickelt. Rund um die Plattform hat sich eine aktive Gemeinschaft gebildet.
+
+## metadata.swiss: Auf dem Weg zu einer nationalen Metadatenplattform
+*21.12.2026*
+
+Aktuell betreibt das BFS zwei Plattformen mit unterschiedlichen Zielen: opendata.swiss fördert die Publikation offener Daten, während I14Y zur Inventarisierung und Harmonisierung der Datenbestände der öffentlichen Verwaltung eingesetzt wird. Beide Plattformen sind Datenkataloge. Im Frühjahr wurden die bisherige Geschäftsstelle Open Government Data und die Interoperabilitätsstelle in der Sektion Kompetenzzentrum Datenbewirtschaftung und Basisdienste vereint. Mit einem neuen Auftrag: Die beiden Angebote sollen gebündelt werden.
+
+Für die technische Umsetzung wurde eine detaillierte Variantenstudie erarbeitet und breit diskutiert. Auf dieser Grundlage ist inzwischen ein Lösungsweg bestimmt; nun beginnt die Umsetzung. Dabei steht die Kontinuität für die Nutzenden im Vordergrund: Die erfassten Metadaten sollen vollständig migriert werden, und die I14Y-API soll durchgängig nutzbar bleiben. Ein erster Schritt ist bereits erfolgt: Die Verwaltung der Nutzungsorganisationen wurde zusammengeführt. Als Nächstes wird die Harvesting-Komponente implementiert, die Datensätze aus den angeschlossenen Katalogen übernimmt. Sie soll im Frühjahr 2027 auf I14Y in Betrieb gehen. Parallel dazu wird die grafische Oberfläche konzipiert. Entwickelt wird die neue Plattform vom BFS-internen Team mit punktueller Unterstützung von externen Expertinnen und Experten.
+
+Über die Fortschritte berichten wir in den nächsten Ausgaben dieses Newsmails ausführlicher.
+
+## Der Steuerungsausschuss wird zum Sounding Board
+*21.12.2026*
+
+Inventarisierungs- und Harmonisierungsarbeiten sind anspruchsvoll und zeitaufwendig. Die Interoperabilitätsplattform soll sie so weit wie möglich erleichtern. Eine Plattform, die auf die Bedürfnisse der Nutzerinnen und Nutzer ausgerichtet ist, kann nicht im stillen Kämmerlein entwickelt werden. Dafür braucht es einen engen Austausch. Die Nutzerinnen und Nutzer kennen die Abläufe und wissen am besten, welche Funktionen ihre Arbeit erleichtern. 
+
+Bislang hat der I14Y-Steuerungsausschuss die Entwicklung der Plattform kritisch begleitet, Ideen eingebracht und die Priorisierung unterstützt.
+
+Der Dialog wird fortgesetzt – in ähnlicher Form, aber unter neuem Namen: Im kommenden Jahr übernimmt ein Sounding Board diese Aufgabe. Die Mitglieder treffen sich einmal pro Quartal, teilweise virtuell. Organisationen, die I14Y oder die Nachfolgeplattform aktiv nutzen, können eine Vertretung entsenden. Einige Organisationen haben bereits an der letzten Sitzung des Steuerungsausschusses eine Vertretung für das Sounding Board benannt.
+
+Der Termin für das nächste Sounding Board ist auf den 23. März 2027 festgelegt. Alle, die an einer Teilnahme interessiert sind, können sich bereits jetzt per E-Mail anmelden ([I14Y@bfs.admin.ch](mailto:i14y@bfs.admin.ch), [opendata@bfs.admin.ch](mailto:opendata@bfs.admin.ch)).
+
+## Merkmale der Register auf I14Y veröffentlicht
+*21.12.2026*
+
+Die Merkmale der Einwohnerregister der Kantone und Gemeinden (EWR) und des Eidgenössischen Gebäude- und Wohnungsregisters (GWR) stehen neu als Konzepte auf I14Y zur Verfügung. Die Konzepte beschreiben die Merkmale, ihre zulässigen Werte und ihre Verwendung in den Registern. Die Dokumentation orientiert sich am amtlichen Katalog der Merkmale für die Personenregister sowie an den einschlägigen eCH-Standards, darunter eCH-0206, eCH-0216 und eCH-0129 für das Gebäude- und Wohnungsregister sowie eCH-0011 für die Einwohnerregister. Zusätzlich sind die Gebäudestammdaten des GWR als Datensatz beschrieben. Verwaltungen, Softwarehersteller und weitere Interessierte können die standardisierten Definitionen herunterladen oder direkt über die APIs nutzen.
+
+Weitere Informationen: Auf I14Y sind die [EWR- und GWR-Konzepte](https://www.i14y.admin.ch/de/catalog/concepts?query=merkmale&publisher=CH1) und die Beschreibung des [Datensatzes der Gebäudestammdaten des GWR](https://www.i14y.admin.ch/de/catalog/datasets/BUILDING_MASTER_DATA/description) zu finden.
+
+## Metadaten für KI-Anwendungen
+*21.12.2026*
+
+Seit dem Hackathon im Frühling 2026 bietet I14Y über das Model Context Protocol (MCP) KI-Anwendungen einen Zugang zu öffentlich publizierten Metadaten an. KI-Anwendungen, die MCP unterstützen, greifen strukturiert auf Datensatzbeschreibungen, Konzepte und Codelisten zu. Dadurch können sie aktuelle Informationen aus einer offiziellen und vertrauenswürdigen Quelle nutzen, statt sich ausschliesslich auf veraltetes Trainingswissen oder allgemeine Websuchen stützen zu müssen. Das verbessert die Qualität der Antworten und verringert das Risiko von Fehlinterpretationen.
+
+Möchten auch Sie Ihrer KI-Anwendung den Zugriff auf die Metadaten der I14Y-Plattform ermöglichen? Wir laden Sie ein, den I14Y-MCP-Server mit Ihrer bevorzugten KI-Software auszuprobieren. Dazu müssen Sie einen Konnektor konfigurieren, indem Sie die Adresse des I14Y-MCP-Servers eingeben. Im [Handbuch](https://handbook.i14y.admin.ch/de/metadaten_abrufen/mcp/) erfahren Sie, wie Sie dabei vorgehen müssen. Zögern Sie nicht, uns Ihr Feedback zu senden – es ist wichtig für uns und hilft uns, die Funktionen des MCP-Servers zu verbessern.
+
+## Treffen der Local Data Stewards
+*21.12.2026*
+
+Daten einmalig zu beschreiben, genügt nicht: Die Einträge auf I14Y müssen regelmässig geprüft, gepflegt und aktuell gehalten werden. Wie das gelingen kann, zeigte das Bundesamt für Gesundheit am Treffen der Local Data Stewards vom 13. November in Bern – einem Austausch zwischen Fachpersonen zu Themen rund um die Inventarisierung und Harmonisierung von Daten. Weitere Themen an der Tagung: Das Bundesarchiv demonstrierte gemeinsam mit dem I14Y-Team, wie LINDAS und I14Y zusammenspielen. Zudem zeigte das I14Y-Team, wie sich der Open-Source-Code der Plattform nutzen lässt.
+
+Vielen Dank allen Teilnehmenden für die spannenden und konstruktiven Diskussionen. Detailinformationen zum Treffen finden Sie in der [Online-Dokumentation](https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/pages/142868592/07+Meet-up+der+Local+Data+Stewards+Rencontre+des+Local+Data+Stewards).
+
 ## Das Projekt I14Y steuert auf seinen Abschluss zu
 *28.09.2026*
 

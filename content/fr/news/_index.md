@@ -13,6 +13,71 @@ Vous souhaitez être informés des nouvelles fonctions et des offres de la plate
 
 {{</alert>}}
 
+## À la fin de la phase de projet I14Y : bilan et perspectives
+*21.12.2026*
+
+L’année touche à sa fin. Il en va de même du programme de gestion nationale des données NaDB qui prend fin et, par là même, la phase de projet de la plateforme d’interopérabilité I14Y. Cette plateforme, que nous avons mise en place progressivement au cours des cinq dernières années, constitue aujourd’hui un outil essentiel pour l’inventorisation et l’harmonisation des données dans l’administration publique. La plateforme I14Y continuera d’exister une fois le projet terminé. Son exploitation est en effet garantie. La plateforme devrait être utilisée de manière intensive à l’avenir également.
+
+La mise en place de la plateforme d’interopérabilité n’aurait pas été possible sans vous: autour de la plateforme s’est constituée une communauté de personnes issues d’une grande variété d’offices et d’organisations, qui travaillent à une documentation professionnelle et à l’harmonisation des données publiques entre les organisations. Nous les en remercions vivement. Nous tenons également à remercier les collaborateurs de l’Office fédéral de l’informatique et des télécommunications (OFIT) et de l’Office fédéral de la statistique (OFS), qui ont conçu, développé et géré conjointement la plateforme I14Y. Dans la première partie de ce newsmail, nous revenons sur les plus de cinq ans d’existence de la plateforme.
+
+En parallèle, nous travaillons déjà à la future plateforme du projet metadata.swiss qui réunira les plateformes actuelles I14Y et opendata.swiss. Le deuxième article donne un aperçu de l’état d’avancement des travaux et des prochaines étapes. Ce newsmail accompagnera la transition: vous y trouverez des informations sur les nouvelles fonctionnalités, des jeux de données et des concepts passionnants, ainsi que des événements, même si tout cela se fera peut-être à l’avenir sous un nouveau nom.
+
+La plateforme est un outil, l’accent est mis sur les données qui y sont consignées. L’OFS a considérablement élargi son éventail de concepts, c’est-à-dire de définitions fondamentales des jeux de données. Ces concepts sont également mis à la disposition d’autres organisations. Afin que ces informations fiables soient exploitées au mieux, nous avons mis en place un accès dédié aux applications IA. Vous en saurez plus à ce sujet ci-dessous.
+
+Je vous souhaite une bonne lecture. Et je tiens à vous remercier chaleureusement de l’excellente collaboration au fil de toutes ces années, de votre confiance, de vos retours d’expérience et de votre engagement. C’est avec confiance et enthousiasme que nous envisageons le projet suivant, metadata.swiss, ainsi que notre avenir commun. Nous nous réjouissons de parcourir ce chemin avec vous.
+
+_Frank Schubert, chef de section au Centre de compétence Gestion des données et services de base de l’Office fédéral de la statistique (OFS)_
+
+## La plateforme I14Y fête ses cinq ans
+*21.12.2026*
+
+Pas de doublons dans la collecte des données: telle était la demande formulée dans une motion adoptée par le Parlement fédéral en 2017. Deux ans plus tard, le Conseil fédéral a chargé l’OFS de promouvoir la réutilisation des données selon le principe once-only. C’est dans ce but qu’a été créé le programme de gestion nationale des données (NaDB). L’un des projets consistait à mettre en place une plateforme destinée à faciliter l’inventorisation et l’harmonisation sémantique des données.
+
+Peu après, une équipe s’est attelée à la conception de la plateforme d’interopérabilité I14Y. Elle a pu pour ce faire, s’appuyer sur une plateforme interne de gestion des données. L’objectif était d’inventorier systématiquement les jeux de données et d’en décrire en détail la structure, afin de jeter les bases des travaux d’harmonisation et de normalisation. La première version de la plateforme I14Y a été mise en ligne à l’été 2021. Elle n’a depuis cessé de se développer. À la mi 2023, le Conseil fédéral a prolongé le programme NaDB jusqu’à fin 2026. Les travaux sur la plateforme d’interopérabilité ont pu se poursuivre.
+
+L’OFS et l’OFIT ont développé conjointement la plateforme d’interopérabilité I14Y de manière agile: l’équipe en charge a défini les fonctionnalités, les a mises en œuvre et les a testées. Elle a perfectionné les éléments qui avaient fait leurs preuves, et en a adapté ou écarté d’autres. Les étapes et les priorités ont été redéfinies au fur et à mesure. Relativement nouveau à l’époque à la Confédération, ce mode de fonctionnement a ouvert la voie à l’innovation, mais a également nécessité un processus d’apprentissage et de transformation. Afin de réduire les dépendances et d’accélérer le développement de fonctionnalités pour l’ensemble de l’administration, la plateforme I14Y a été progressivement dissociée, sur le plan technique, du catalogue de données de l’OFS. Le passage au cloud public qui a suivi était une première et a pris beaucoup de temps. Il a toutefois contribué à simplifier le développement et à renforcer la stabilité de la plateforme. D’ici la fin du projet, toutes les fonctionnalités exigées par la LMETA auront été mises en œuvre. Conformément à la législation en vigueur, le code source a été publié sous forme de logiciel open source. De plus, une étroite collaboration s’est mise en place avec Lindas, le service de données liées de la Confédération.
+
+En un peu plus de cinq ans, la plateforme I14Y est devenue un outil incontournable pour inventorier et harmoniser les données. Une communauté dynamique s’est développée autour de la plateforme.
+
+## metadata.swiss: vers une plateforme nationale de métadonnées
+*21.12.2026*
+
+Actuellement, l’OFS gère deux plateformes ayant des objectifs différents: opendata.swiss encourage la publication de données ouvertes (OGD), tandis que la plateforme I14Y est utilisée pour recenser et harmoniser les jeux de données de l’administration publique. Il s’agit dans les deux cas de plateformes de données. Au printemps, l’ancien secrétariat Open Government Data et le service chargé de l’interopérabilité ont été regroupés au sein de la section Centre de compétences Gestion des données et services de base. Cette section s’est vu confier un nouveau mandat: regrouper ces deux offres.
+
+Une étude détaillée des différentes options a été élaborée et a fait l’objet de discussions approfondies en vue de la mise en œuvre technique. Une solution a été définie sur cette base; l’heure est à la mise en œuvre. Pour les utilisateurs, la priorité est à la continuité: il s’agit de migrer entièrement les métadonnées saisies et de veiller à ce que l’API I14Y reste accessible à tous les niveaux. Une première étape a déjà été franchie; la gestion des organisations d’exploitation a été regroupée. L’étape suivante consiste à implémenter les composants de moissonnage, qui reprennent les jeux de données des catalogues reliés. Elle devrait être mise en œuvre au printemps 2027 sur la plateforme I14Y. La conception de l’interface graphique s’effectuera en parallèle. La nouvelle plateforme est développée par une équipe interne de l’OFS, avec le soutien ponctuel d’experts externes.
+
+Vous trouverez des plus amples informations au sujet de l’avancement du projet dans les prochains numéros de ce newsmail.
+
+## Le comité de pilotage devient le sounding board
+*21.12.2026*
+
+Les travaux d’inventorisation et d’harmonisation sont complexes et prennent beaucoup de temps. La plateforme d’interopérabilité vise à en faciliter la réalisation autant que possible. Une plateforme conçue pour répondre aux besoins des utilisateurs ne peut pas être développée à huis clos. Son développement nécessite une collaboration étroite. Les utilisateurs connaissent bien les processus et savent mieux que quiconque quelles fonctionnalités facilitent leur travail.
+
+Jusqu’à présent, le comité de pilotage de la plateforme I14Y a suivi le développement de la plateforme en y apportant ses critiques et suggestions, et en contribuant à la définition des priorités.
+
+Le dialogue se poursuit sous une forme similaire, mais sous un autre nom: l’année prochaine, un comité consultatif (sounding board) se chargera de cette tâche. Ses membres se réuniront une fois par trimestre, parfois en ligne. Les organisations qui utilisent activement la plateforme I14Y ou celle qui lui succédera peuvent se faire représenter. Certaines organisations ont déjà désigné un représentant au sein du comité consultatif lors de la dernière séance du comité de pilotage. La date du prochain sounding board est fixé au 23 mars 2027. Toutes les personnes intéressées à y participer peuvent d’ores et déjà s’annoncer par e-mail ([I14Y@bfs.admin.ch](mailto:i14y@bfs.admin.ch), [opendata@bfs.admin.ch](mailto:opendata@bfs.admin.ch))
+
+## Caractères des registres publiés sur I14Y
+*21.12.2026*
+
+Les caractères des registres des habitants cantonaux et communaux et du Registre fédéral des bâtiments et des logements (RegBL) sont désormais disponibles sous forme de concepts sur la plateforme I14Y. Ces concepts décrivent les caractères, leurs valeurs admissibles et leur utilisation dans les registres. La documentation s’appuie sur le catalogue officiel des caractères des registres de personnes ainsi que sur les normes eCH applicables, notamment les normes eCH-0206, eCH-0216 et eCH-0129 pour le RegBL et la norme eCH-0011 pour les registres des habitants. Les données de référence du RegBL relatives aux bâtiments sont par ailleurs décrites sous forme de jeu de données. Les administrations, les fournisseurs de logiciels et toute autre instance intéressée peuvent télécharger les définitions normalisées ou les utiliser directement via les API.
+
+Informations complémentaires: vous trouverez sur la plateforme I14Y les [concepts des registres des habitants et du RegBL](https://www.i14y.admin.ch/fr/catalog/concepts?query=merkmale&publisher=CH1) ainsi que la description du [jeu de données relatif aux données de référence des bâtiments](https://www.i14y.admin.ch/fr/catalog/datasets/BUILDING_MASTER_DATA/description) tirées du RegBL.
+
+## Métadonnées pour les applications IA
+*21.12.2026*
+
+Depuis le hackathon du printemps 2026, la plateforme I14Y permet aux applications IA d’accéder, via le Model Context Protocol (MCP), aux métadonnées rendues publiques. Les applications IA prenant en charge le MCP peuvent ce faisant accéder de manière structurée aux descriptions des jeux de données, aux concepts et aux listes de codes. Elles disposent ainsi d’informations actualisées provenant d’une source officielle et fiable, sans devoir passer par des connaissances d’entrainement obsolètes ou par des recherches générales sur Internet. La qualité des réponses s’en trouve améliorée et le risque d’interprétations erronées est moins important.
+
+Souhaitez-vous, vous aussi, permettre à votre application IA d’accéder aux métadonnées de la plateforme I14Y? Nous vous invitons à découvrir le MCP serveur I14Y avec votre GPT préféré. Pour ce faire, il vous faudra configurer un connecteur en saisissant l’adresse du serveur I14Y-MCP. Le [manuel d’utilisation](https://handbook.i14y.admin.ch/de/metadaten_abrufen/mcp/) vous indiquera comment procéder. N’hésitez pas à nous faire parvenir votre retour d’expérience. Cela  nous permettra d’améliorer les fonctionnalités du MCP serveur.
+
+## Rencontre des administrateurs locaux des données
+*21.12.2026*
+
+Il ne suffit pas de décrire les données une seule fois. Il faut aussi vérifier régulièrement les données saisies sur la plateforme I14Y et les tenir à jour. L’Office fédéral de la santé publique (OFSP) a montré comment procéder lors de la réunion des administrateurs locaux des données (Local Data Stewards) qui s’est tenue le 13 novembre à Berne – un échange entre spécialistes sur des thèmes liés à l’inventorisation et à l’harmonisation des données. Autres thèmes abordés: les Archives fédérales ont montré, en collaboration avec l’équipe I14Y, comment LINDAS et la plateforme I14Y travaillent main dans la main. Par ailleurs, l’équipe I14Y a montré comment exploiter le code open source de la plateforme.
+
+Merci pour ces discussions constructives et pour vos nombreux retours Vous trouverez des informations détaillées sur cette réunion dans la [documentation en ligne](https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/pages/142868592/07+Meet-up+der+Local+Data+Stewards+Rencontre+des+Local+Data+Stewards).
+
 ## Ensemble pour améliorer les métadonnées: forum OGD et rencontre des administrateurs locaux des données
 *28.09.2026*
 

@@ -13,6 +13,71 @@ Desiderate essere informati sulle nuove funzionalità e offerte della piattaform
 
 {{</alert>}}
 
+## Al termine della fase di progetto di I14Y: una retrospettiva e una prospettiva
+*21.12.2026*
+
+L’anno sta volgendo al termine e con esso si conclude anche il programma Gestione dei dati a livello nazionale (NaDB) e la fase di progetto della piattaforma di interoperabilità I14Y, sviluppata, passo dopo passo, in un po’ più di cinque anni. Oggi rappresenta uno strumento centrale per l’inventario e l’armonizzazione dei dati nelle amministrazioni pubbliche. La piattaforma I14Y continuerà a esistere anche dopo che il progetto sarà concluso. Il suo funzionamento è infatti garantito e la piattaforma continuerà ad essere utilizzata intensamente.
+
+La creazione della piattaforma di interoperabilità è stata possibile soprattutto grazie a voi: attorno alla piattaforma è nata una comunità di persone provenienti dai più svariati enti e organizzazioni, che si impegnano a favore di una documentazione professionale e dell’armonizzazione dei dati pubblici a livello interorganizzativo. Ci teniamo a ringraziarvi di cuore! Il nostro ringraziamento va anche al personale dell’Ufficio federale dell’informatica e della telecomunicazione (UFIT) e a quello dell’Ufficio federale di statistica (UST), che hanno ideato, sviluppato e gestito congiuntamente il progetto I14Y. Nella prima parte di questa newsmail ripercorriamo gli oltre cinque anni di storia della piattaforma.
+
+Allo stesso tempo, stiamo già lavorando alla futura piattaforma: nel progetto metadata.swiss, I14Y e opendata.swiss vengono integrate in un’unica piattaforma nazionale completa e dedicata ai metadati. Il secondo contributo offre una panoramica sullo stato di avanzamento dei lavori e sulle prossime fasi di sviluppo. Questa newsmail accompagnerà voi lettori e lettrici durante la transizione: vi terremo aggiornati sulle nuove funzionalità, su interessanti set di dati e concetti, nonché sugli eventi, anche se in futuro forse con un nuovo nome.
+
+La piattaforma è uno strumento, al centro del quale si trovano i dati che vi sono documentati. L’Ufficio federale di statistica (UST) ha ampliato notevolmente la propria offerta di concetti, ovvero di definizioni di base relative agli elementi di dati. I concetti pubblicati sono a disposizione anche di altre organizzazioni. Affinché queste informazioni affidabili possano essere sfruttate al meglio, abbiamo creato un accesso speciale appositamente per le applicazioni di IA. Per saperne di più, leggete le sezioni successive di questa newsmail.
+
+Vi auguro una piacevole lettura e vorrei ringraziarvi di cuore per l’ottima collaborazione in tutti questi anni, per la vostra fiducia, i vostri riscontri e il vostro impegno. È con fiducia e ottimismo che dobbiamo guardare al prossimo progetto, metadata.swiss, e al nostro futuro comune. Saremo lieti di intraprendere questo percorso insieme a voi.
+
+_Frank Schubert, responsabile della sezione Centro di competenza per la gestione dei dati e i servizi di base presso l’Ufficio federale di statistica (UST)_
+
+## Cinque anni di I14Y
+*21.12.2026*
+
+Nessun doppione nella rilevazione dei dati: questa era la richiesta avanzata in una mozione approvata dal Parlamento federale nel 2017. Due anni dopo, il Consiglio federale ha incaricato l’Ufficio federale di statistica (UST) di promuovere l’utilizzo multiplo dei dati secondo il principio «once-only». A tal fine è stato istituito il programma «Gestione dei dati a livello nazionale» (NaDB). Uno dei progetti consisteva nella creazione di una piattaforma che servisse per l’inventario e l’armonizzazione semantica dei dati.
+
+Poco dopo, un team ha iniziato a lavorare alla progettazione della piattaforma di interoperabilità I14Y. Per farlo, ha potuto avvalersi di una piattaforma interna di gestione dei dati. L’obiettivo era quello di inventariare sistematicamente le banche dati e descriverne in dettaglio le strutture per poi utilizzare tali descrizioni come base per i lavori di armonizzazione e standardizzazione. Nell’estate del 2021 è stata lanciata online la prima versione di I14Y; da allora la piattaforma è stata ampliata gradualmente. A metà del 2023, il Consiglio federale ha prorogato il programma NaDB fino alla fine del 2026. È stato così possibile continuare a sviluppare la piattaforma di interoperabilità.
+
+La piattaforma I14Y è stata sviluppata in modo agile dall’UST in collaborazione con l’UFIT: il team ha descritto, implementato e testato le funzionalità. Quelle che si sono dimostrate efficaci sono poi state ulteriormente sviluppate, mentre le altre sono state modificate o eliminate. Le fasi e le priorità sono state costantemente aggiornate. Questo approccio, all’epoca piuttosto nuovo per la Confederazione, ha favorito l’innovazione, richiedendo al contempo un processo di apprendimento e di cambiamento. Nel corso del tempo, dal punto di vista tecnico la piattaforma I14Y è stata resa indipendente dal catalogo dei dati dell’UST, così da ridurre le dipendenze e accelerare lo sviluppo di funzionalità destinate all’intera Amministrazione federale. Il passaggio al cloud pubblico, previsto in un secondo tempo, rappresentava un territorio inesplorato, che ha quindi richiesto molto tempo. Ha tuttavia contribuito a semplificare lo sviluppo della piattaforma e ad aumentarne la stabilità. Al termine del progetto, tutte le funzionalità richieste dalla LMeCA sono state implementate. Il codice sorgente è stato pubblicato come software open source, secondo quanto previsto dalle disposizioni di legge. Inoltre, è stata instaurata una stretta collaborazione con LINDAS, il servizio di linked data della Confederazione.
+
+In poco più di cinque anni, la piattaforma I14Y è diventata uno strumento fondamentale per l’inventario e l’armonizzazione dei dati, intorno alla quale si è sviluppata una comunità attiva.
+
+## metadata.swiss: verso una piattaforma nazionale di metadati
+*21.12.2026*
+
+Attualmente l’Ufficio federale di statistica (UST) gestisce due piattaforme che hanno finalità diverse: opendata.swiss promuove la pubblicazione di dati aperti (OGD), mentre I14Y viene utilizzata per l’inventario e l’armonizzazione delle banche dati delle amministrazioni pubbliche. Entrambe le piattaforme sono cataloghi di dati. In primavera, la Segreteria Open Government Data e il servizio di interoperabilità sono stati accorpati nella sezione Centro di competenza per la gestione dei dati e i servizi di base. A questa sezione è stato affidato un nuovo compito: riunire le due piattaforme.
+
+Per capire quale era la migliore opzione dal punto di vista tecnico, è stato effettuato uno studio dettagliato delle diverse opzioni, che è stato poi ampiamente discusso. Su tale base è stata quindi individuata una possibile soluzione, che è ora in fase di attuazione. La soluzione scelta ha come priorità la continuità per gli utenti: i metadati raccolti devono essere migrati integralmente e deve essere possibile utilizzare l’API I14Y in ogni fase del processo. Un primo passo in questo senso è già stato compiuto, poiché la gestione delle organizzazioni che utilizzano le piattaforme è stata accorpata. Come prossima tappa, verrà implementata la componente di harvesting, che acquisisce i set di dati dai cataloghi collegati. Tale componente dovrebbe essere attivata sulla piattaforma I14Y nella primavera del 2027. Parallelamente, verrà progettata l’interfaccia grafica. La nuova piattaforma viene sviluppata dal team interno dell’Ufficio federale di statistica (UST), con il supporto puntuale di esperti esterni.
+
+Nelle prossime newsmail sul tema forniremo informazioni più dettagliate sui progressi compiuti.
+
+## Il comitato direttivo si trasforma in sounding board
+*21.12.2026*
+
+I lavori di inventario e armonizzazione sono impegnativi e richiedono molto tempo, ma la piattaforma di interoperabilità dovrebbe facilitarli il più possibile. Una piattaforma pensata per soddisfare le esigenze degli utenti non può essere sviluppata a porte chiuse. Al contrario, è necessario mantenere un dialogo continuo e costruttivo tra tutte le parti interessate. Gli utenti conoscono bene le procedure e sanno meglio di chiunque altro quali funzionalità facilitano il loro lavoro.
+
+Il comitato direttivo dell’I14Y ha finora seguito con occhio critico lo sviluppo della piattaforma, proponendo idee e partecipando alla definizione delle priorità.
+
+Il dialogo prosegue in forma simile, ma con un nuovo nome: l’anno prossimo questo compito sarà affidato a un sounding board. I membri si riuniranno una volta ogni tre mesi, talvolta anche in modalità virtuale. Le organizzazioni che utilizzano attivamente I14Y o la piattaforma che la sostituirà potranno inviare qualcuno a partecipare in rappresentanza. In occasione dell’ultima riunione del comitato direttivo alcune organizzazioni hanno già designato chi prenderà parte al sounding board in loro vece. Il prossimo sounding board si terrà il 23 marzo 2027. Tutte le persone interessate a partecipare possono già annunciarsi inviando un’e-mail agli indirizzi [I14Y@bfs.admin.ch](mailto:i14y@bfs.admin.ch) e [opendata@bfs.admin.ch](mailto:opendata@bfs.admin.ch).
+
+## Caratteristiche dei registri pubblicate su I14Y
+*21.12.2026*
+
+Su I14Y, le caratteristiche dei registri cantonali e comunali degli abitanti (RdA) e del Registro federale degli edifici e delle abitazioni (REA) sono ora disponibili come modelli. I concetti descrivono le caratteristiche, i loro valori ammessi e il loro utilizzo nei registri. La documentazione si basa sul catalogo ufficiale delle caratteristiche dei registri di persone e sugli standard eCH pertinenti, tra cui l’eCH-0206, l’eCH-0216 e l’eCH-0129 per il REA, nonché l’eCH-0011 per i registri degli abitanti. Inoltre, i dati di base degli edifici contenuti nel REA sono descritti come set di dati. Le amministrazioni, i produttori di software e altri soggetti interessati possono scaricare le definizioni standardizzate oppure utilizzarle direttamente tramite le API.
+
+Ulteriori informazioni: su I14Y sono disponibili i [concetti RdA e REA](https://www.i14y.admin.ch/it/catalog/concepts?query=merkmale&publisher=CH1) e la descrizione del [set di dati relativo ai dati di base degli edifici tratti](https://www.i14y.admin.ch/it/catalog/datasets/BUILDING_MASTER_DATA/description) dal REA.
+
+## Metadati per applicazioni di IA
+*21.12.2026*
+
+A partire dall’hackathon della primavera del 2026, la piattaforma I14Y offre alle applicazioni di IA un accesso ai metadati pubblicati tramite il Model Context Protocol (MCP). Le applicazioni di IA che supportano l’MCP accedono in modo strutturato alle descrizioni dei set di dati, ai concetti e alle liste di codici. Possono così attingere a informazioni aggiornate provenienti da una fonte ufficiale e affidabile, invece di dover fare affidamento esclusivamente su nozioni attinte da un obsoleto addestramento dell’AI o su ricerche generiche sul web. Questo migliora la qualità delle risposte e riduce il rischio di interpretazioni errate.
+
+Desiderate anche voi consentire alla vostra applicazione di IA di accedere ai metadati I14Y? Vi invitiamo a sperimentare il server MCP della piattaforma I14Y con il vostro GPT preferito. Per farlo, dovete configurare una connessione inserendo l’indirizzo del server I14Y-MCP. Il procedimento è descritto in tedesco nel [manuale I14Y](https://handbook.i14y.admin.ch/de/metadaten_abrufen/mcp/). Inviateci pure i vostri feedback al riguardo: sono molto importanti perché ci permetteranno di migliorare le funzionalità del server MCP.
+
+## Incontro dei local data steward
+*21.12.2026*
+
+Non basta descrivere i dati una volta sola: le voci pubblicate sulla piattaforma I14Y devono essere controllate, mantenute e aggiornate regolarmente. L’Ufficio federale della sanità pubblica ha illustrato come fare in occasione dell’incontro dei local data steward, tenutosi il 13 novembre a Berna, un momento di scambio tra esperti su temi relativi all’inventario e all’armonizzazione dei dati. All’incontro sono stati trattati anche altri temi: l’Archivio Federale, insieme al team I14Y, ha illustrato come LINDAS e I14Y interagiscono tra loro. Inoltre, il team I14Y ha mostrato come utilizzare il codice open source della piattaforma.
+
+Grazie mille a tutti i partecipanti per le discussioni stimolanti e costruttive. Per informazioni dettagliate sull’incontro, consultate la [documentazione online](https://confluence.swissdatacommunity.ch/spaces/SHAREDOGD/pages/142868592/07+Meet-up+der+Local+Data+Stewards+Rencontre+des+Local+Data+Stewards) ad esso relativa.
+
 ## Insieme per migliorare i metadati: Forum OGD e raduno dei Local Data Stewards
 *28.09.2026*
 
