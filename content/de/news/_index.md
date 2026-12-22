@@ -31,6 +31,8 @@ _Frank Schubert, Sektionschef Kompetenzzentrum Datenbewirtschaftung und Basisdie
 ## Fünf Jahre I14Y
 *21.12.2026*
 
+{{< figure src="/img/news/nm4-2026_torte.jpg" alt="Symbolbild Torte für I14Y" width="125px" class="float-left img-news-thumb" >}}
+
 Keine Doppelspurigkeiten bei der Datenerhebung – das forderte eine Motion, die das eidgenössische Parlament im Jahr 2017 angenommen hat. Zwei Jahre später beauftragte der Bundesrat das BFS, die Mehrfachnutzung von Daten nach dem Once-Only-Prinzip voranzutreiben. Zu diesem Zweck wurde das Programm Nationale Datenbewirtschaftung (NaDB) geschaffen. Eines der Projekte war der Aufbau einer Plattform als Hilfsmittel für die Inventarisierung und die semantische Harmonisierung von Daten.
 
 Bald darauf begann ein Team mit der Konzeption der Interoperabilitätsplattform I14Y. Dabei konnte es auf einer amtsinternen Datenverwaltungsplattform aufbauen. Ziel war, Datenbestände systematisch zu inventarisieren und ihre Strukturen detailliert zu beschreiben – als Grundlage für Harmonisierungs- und Standardisierungsarbeiten. Im Sommer 2021 ging die erste Version von I14Y online; seither wurde die Plattform Schritt für Schritt ausgebaut. Mitte 2023 verlängerte der Bundesrat das Programm NaDB bis Ende 2026. Die Arbeit an der Interoperabilitätsplattform konnte fortgesetzt werden.
@@ -42,6 +44,8 @@ In gut fünf Jahren hat sich I14Y zu einem zentralen Werkzeug für die Inventari
 ## metadata.swiss: Auf dem Weg zu einer nationalen Metadatenplattform
 *21.12.2026*
 
+{{< figure src="/img/news/nm4-2026_metadata.jpg" alt="Symbolbild neue Metadatenplattform" width="125px" class="float-left img-news-thumb" >}}
+
 Aktuell betreibt das BFS zwei Plattformen mit unterschiedlichen Zielen: opendata.swiss fördert die Publikation offener Daten, während I14Y zur Inventarisierung und Harmonisierung der Datenbestände der öffentlichen Verwaltung eingesetzt wird. Beide Plattformen sind Datenkataloge. Im Frühjahr wurden die bisherige Geschäftsstelle Open Government Data und die Interoperabilitätsstelle in der Sektion Kompetenzzentrum Datenbewirtschaftung und Basisdienste vereint. Mit einem neuen Auftrag: Die beiden Angebote sollen gebündelt werden.
 
 Für die technische Umsetzung wurde eine detaillierte Variantenstudie erarbeitet und breit diskutiert. Auf dieser Grundlage ist inzwischen ein Lösungsweg bestimmt; nun beginnt die Umsetzung. Dabei steht die Kontinuität für die Nutzenden im Vordergrund: Die erfassten Metadaten sollen vollständig migriert werden, und die I14Y-API soll durchgängig nutzbar bleiben. Ein erster Schritt ist bereits erfolgt: Die Verwaltung der Nutzungsorganisationen wurde zusammengeführt. Als Nächstes wird die Harvesting-Komponente implementiert, die Datensätze aus den angeschlossenen Katalogen übernimmt. Sie soll im Frühjahr 2027 auf I14Y in Betrieb gehen. Parallel dazu wird die grafische Oberfläche konzipiert. Entwickelt wird die neue Plattform vom BFS-internen Team mit punktueller Unterstützung von externen Expertinnen und Experten.
@@ -50,6 +54,8 @@ Für die technische Umsetzung wurde eine detaillierte Variantenstudie erarbeitet
 
 ## Der Steuerungsausschuss wird zum Sounding Board
 *21.12.2026*
+
+{{< figure src="/img/news/nm4-2026_kompass.jpg" alt="Symbolbild Kompass" width="125px" class="float-left img-news-thumb" >}}
 
 Inventarisierungs- und Harmonisierungsarbeiten sind anspruchsvoll und zeitaufwendig. Die Interoperabilitätsplattform soll sie so weit wie möglich erleichtern. Eine Plattform, die auf die Bedürfnisse der Nutzerinnen und Nutzer ausgerichtet ist, kann nicht im stillen Kämmerlein entwickelt werden. Dafür braucht es einen engen Austausch. Die Nutzerinnen und Nutzer kennen die Abläufe und wissen am besten, welche Funktionen ihre Arbeit erleichtern. 
 
@@ -62,6 +68,8 @@ Der Termin für das nächste Sounding Board ist auf den 23. März 2027 festgeleg
 ## Merkmale der Register auf I14Y veröffentlicht
 *21.12.2026*
 
+{{< figure src="/img/news/nm4-2026_ewr.jpg" alt="Symbolbild Einwohner- und Gebäuderegister" width="125px" class="float-left img-news-thumb" >}}
+
 Die Merkmale der Einwohnerregister der Kantone und Gemeinden (EWR) und des Eidgenössischen Gebäude- und Wohnungsregisters (GWR) stehen neu als Konzepte auf I14Y zur Verfügung. Die Konzepte beschreiben die Merkmale, ihre zulässigen Werte und ihre Verwendung in den Registern. Die Dokumentation orientiert sich am amtlichen Katalog der Merkmale für die Personenregister sowie an den einschlägigen eCH-Standards, darunter eCH-0206, eCH-0216 und eCH-0129 für das Gebäude- und Wohnungsregister sowie eCH-0011 für die Einwohnerregister. Zusätzlich sind die Gebäudestammdaten des GWR als Datensatz beschrieben. Verwaltungen, Softwarehersteller und weitere Interessierte können die standardisierten Definitionen herunterladen oder direkt über die APIs nutzen.
 
 Weitere Informationen: Auf I14Y sind die [EWR- und GWR-Konzepte](https://www.i14y.admin.ch/de/catalog/concepts?query=merkmale&publisher=CH1) und die Beschreibung des [Datensatzes der Gebäudestammdaten des GWR](https://www.i14y.admin.ch/de/catalog/datasets/BUILDING_MASTER_DATA/description) zu finden.
@@ -69,12 +77,16 @@ Weitere Informationen: Auf I14Y sind die [EWR- und GWR-Konzepte](https://www.i14
 ## Metadaten für KI-Anwendungen
 *21.12.2026*
 
+{{< figure src="/img/news/nm4-2026_bot.jpg" alt="Symbolbild Roboter" width="125px" class="float-left img-news-thumb" >}}
+
 Seit dem Hackathon im Frühling 2026 bietet I14Y über das Model Context Protocol (MCP) KI-Anwendungen einen Zugang zu öffentlich publizierten Metadaten an. KI-Anwendungen, die MCP unterstützen, greifen strukturiert auf Datensatzbeschreibungen, Konzepte und Codelisten zu. Dadurch können sie aktuelle Informationen aus einer offiziellen und vertrauenswürdigen Quelle nutzen, statt sich ausschliesslich auf veraltetes Trainingswissen oder allgemeine Websuchen stützen zu müssen. Das verbessert die Qualität der Antworten und verringert das Risiko von Fehlinterpretationen.
 
 Möchten auch Sie Ihrer KI-Anwendung den Zugriff auf die Metadaten der I14Y-Plattform ermöglichen? Wir laden Sie ein, den I14Y-MCP-Server mit Ihrer bevorzugten KI-Software auszuprobieren. Dazu müssen Sie einen Konnektor konfigurieren, indem Sie die Adresse des I14Y-MCP-Servers eingeben. Im [Handbuch](https://handbook.i14y.admin.ch/de/metadaten_abrufen/mcp/) erfahren Sie, wie Sie dabei vorgehen müssen. Zögern Sie nicht, uns Ihr Feedback zu senden – es ist wichtig für uns und hilft uns, die Funktionen des MCP-Servers zu verbessern.
 
 ## Treffen der Local Data Stewards
 *21.12.2026*
+
+{{< figure src="/img/news/nm4-2026_lds.jpg" alt="Symbolbild Treffen Local Data Stewards" width="125px" class="float-left img-news-thumb" >}}
 
 Daten einmalig zu beschreiben, genügt nicht: Die Einträge auf I14Y müssen regelmässig geprüft, gepflegt und aktuell gehalten werden. Wie das gelingen kann, zeigte das Bundesamt für Gesundheit am Treffen der Local Data Stewards vom 13. November in Bern – einem Austausch zwischen Fachpersonen zu Themen rund um die Inventarisierung und Harmonisierung von Daten. Weitere Themen an der Tagung: Das Bundesarchiv demonstrierte gemeinsam mit dem I14Y-Team, wie LINDAS und I14Y zusammenspielen. Zudem zeigte das I14Y-Team, wie sich der Open-Source-Code der Plattform nutzen lässt.
 
@@ -121,7 +133,7 @@ Jonas Bieri und Daniela Cattalan gaben an in ihrem Vortrag an den diesjährigen 
 
 Im letzten Monat hat das BAV 20 Datensätze aus verschiedenen Tätigkeitsbereichen öffentlich zugänglich auf I14Y beschrieben; weitere Einträge sollen in den kommenden Monaten folgen. Ausgangspunkt war die Aufarbeitung und Überarbeitung ihres bestehenden Dateninventars.
 
-Für die Bewirtschaftung hat das BAV einen pragmatischen Ansatz gewählt: Es nutzt die vorhandenen technischen Mittel. Da intern zusätzliche Attribute benötigt werden, die nicht in I14Y abgebildet werden sollen, wird das Inventar in einer Tabelle in Microsoft Teams geführt. Diese wird regelmässig mit ✦Power Automate✦ verarbeitet. Dabei entsteht ein Export, der in I14Y eingelesen werden kann.
+Für die Bewirtschaftung hat das BAV einen pragmatischen Ansatz gewählt: Es nutzt die vorhandenen technischen Mittel. Da intern zusätzliche Attribute benötigt werden, die nicht in I14Y abgebildet werden sollen, wird das Inventar in einer Tabelle in Microsoft Teams geführt. Diese wird regelmässig mit Power Automate verarbeitet. Dabei entsteht ein Export, der in I14Y eingelesen werden kann.
 
 Dank dieser Lösung behält das BAV die gewünschte Flexibilität. Gleichzeitig stellt das Amt sicher, dass seine Daten im zentralen Katalog auffindbar sind – wie es das Bundesgesetz über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben ([EMBAG](https://www.fedlex.admin.ch/eli/cc/2023/682/de)) verlangt. Entscheidend ist dabei nicht nur die Erfassung der Datensätze: Klare Governance-Prozesse sollen gewährleisten, dass die Metadaten künftig aktuell bleiben.
 

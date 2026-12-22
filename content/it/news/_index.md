@@ -31,6 +31,8 @@ _Frank Schubert, responsabile della sezione Centro di competenza per la gestione
 ## Cinque anni di I14Y
 *21.12.2026*
 
+{{< figure src="/img/news/nm4-2026_torte.jpg" alt="Torta per i cinque anni di I14Y" width="125px" class="float-left img-news-thumb" >}}
+
 Nessun doppione nella rilevazione dei dati: questa era la richiesta avanzata in una mozione approvata dal Parlamento federale nel 2017. Due anni dopo, il Consiglio federale ha incaricato l’Ufficio federale di statistica (UST) di promuovere l’utilizzo multiplo dei dati secondo il principio «once-only». A tal fine è stato istituito il programma «Gestione dei dati a livello nazionale» (NaDB). Uno dei progetti consisteva nella creazione di una piattaforma che servisse per l’inventario e l’armonizzazione semantica dei dati.
 
 Poco dopo, un team ha iniziato a lavorare alla progettazione della piattaforma di interoperabilità I14Y. Per farlo, ha potuto avvalersi di una piattaforma interna di gestione dei dati. L’obiettivo era quello di inventariare sistematicamente le banche dati e descriverne in dettaglio le strutture per poi utilizzare tali descrizioni come base per i lavori di armonizzazione e standardizzazione. Nell’estate del 2021 è stata lanciata online la prima versione di I14Y; da allora la piattaforma è stata ampliata gradualmente. A metà del 2023, il Consiglio federale ha prorogato il programma NaDB fino alla fine del 2026. È stato così possibile continuare a sviluppare la piattaforma di interoperabilità.
@@ -42,6 +44,8 @@ In poco più di cinque anni, la piattaforma I14Y è diventata uno strumento fond
 ## metadata.swiss: verso una piattaforma nazionale di metadati
 *21.12.2026*
 
+{{< figure src="/img/news/nm4-2026_metadata.jpg" alt="Illustrazione della nuova piattaforma di metadati" width="125px" class="float-left img-news-thumb" >}}
+
 Attualmente l’Ufficio federale di statistica (UST) gestisce due piattaforme che hanno finalità diverse: opendata.swiss promuove la pubblicazione di dati aperti (OGD), mentre I14Y viene utilizzata per l’inventario e l’armonizzazione delle banche dati delle amministrazioni pubbliche. Entrambe le piattaforme sono cataloghi di dati. In primavera, la Segreteria Open Government Data e il servizio di interoperabilità sono stati accorpati nella sezione Centro di competenza per la gestione dei dati e i servizi di base. A questa sezione è stato affidato un nuovo compito: riunire le due piattaforme.
 
 Per capire quale era la migliore opzione dal punto di vista tecnico, è stato effettuato uno studio dettagliato delle diverse opzioni, che è stato poi ampiamente discusso. Su tale base è stata quindi individuata una possibile soluzione, che è ora in fase di attuazione. La soluzione scelta ha come priorità la continuità per gli utenti: i metadati raccolti devono essere migrati integralmente e deve essere possibile utilizzare l’API I14Y in ogni fase del processo. Un primo passo in questo senso è già stato compiuto, poiché la gestione delle organizzazioni che utilizzano le piattaforme è stata accorpata. Come prossima tappa, verrà implementata la componente di harvesting, che acquisisce i set di dati dai cataloghi collegati. Tale componente dovrebbe essere attivata sulla piattaforma I14Y nella primavera del 2027. Parallelamente, verrà progettata l’interfaccia grafica. La nuova piattaforma viene sviluppata dal team interno dell’Ufficio federale di statistica (UST), con il supporto puntuale di esperti esterni.
@@ -50,6 +54,8 @@ Nelle prossime newsmail sul tema forniremo informazioni più dettagliate sui pro
 
 ## Il comitato direttivo si trasforma in sounding board
 *21.12.2026*
+
+{{< figure src="/img/news/nm4-2026_kompass.jpg" alt="Illustrazione di una bussola" width="125px" class="float-left img-news-thumb" >}}
 
 I lavori di inventario e armonizzazione sono impegnativi e richiedono molto tempo, ma la piattaforma di interoperabilità dovrebbe facilitarli il più possibile. Una piattaforma pensata per soddisfare le esigenze degli utenti non può essere sviluppata a porte chiuse. Al contrario, è necessario mantenere un dialogo continuo e costruttivo tra tutte le parti interessate. Gli utenti conoscono bene le procedure e sanno meglio di chiunque altro quali funzionalità facilitano il loro lavoro.
 
@@ -60,6 +66,8 @@ Il dialogo prosegue in forma simile, ma con un nuovo nome: l’anno prossimo que
 ## Caratteristiche dei registri pubblicate su I14Y
 *21.12.2026*
 
+{{< figure src="/img/news/nm4-2026_ewr.jpg" alt="Illustrazione dei registri degli abitanti e degli edifici" width="125px" class="float-left img-news-thumb" >}}
+
 Su I14Y, le caratteristiche dei registri cantonali e comunali degli abitanti (RdA) e del Registro federale degli edifici e delle abitazioni (REA) sono ora disponibili come modelli. I concetti descrivono le caratteristiche, i loro valori ammessi e il loro utilizzo nei registri. La documentazione si basa sul catalogo ufficiale delle caratteristiche dei registri di persone e sugli standard eCH pertinenti, tra cui l’eCH-0206, l’eCH-0216 e l’eCH-0129 per il REA, nonché l’eCH-0011 per i registri degli abitanti. Inoltre, i dati di base degli edifici contenuti nel REA sono descritti come set di dati. Le amministrazioni, i produttori di software e altri soggetti interessati possono scaricare le definizioni standardizzate oppure utilizzarle direttamente tramite le API.
 
 Ulteriori informazioni: su I14Y sono disponibili i [concetti RdA e REA](https://www.i14y.admin.ch/it/catalog/concepts?query=merkmale&publisher=CH1) e la descrizione del [set di dati relativo ai dati di base degli edifici tratti](https://www.i14y.admin.ch/it/catalog/datasets/BUILDING_MASTER_DATA/description) dal REA.
@@ -67,12 +75,16 @@ Ulteriori informazioni: su I14Y sono disponibili i [concetti RdA e REA](https://
 ## Metadati per applicazioni di IA
 *21.12.2026*
 
+{{< figure src="/img/news/nm4-2026_bot.jpg" alt="Illustrazione di un robot" width="125px" class="float-left img-news-thumb" >}}
+
 A partire dall’hackathon della primavera del 2026, la piattaforma I14Y offre alle applicazioni di IA un accesso ai metadati pubblicati tramite il Model Context Protocol (MCP). Le applicazioni di IA che supportano l’MCP accedono in modo strutturato alle descrizioni dei set di dati, ai concetti e alle liste di codici. Possono così attingere a informazioni aggiornate provenienti da una fonte ufficiale e affidabile, invece di dover fare affidamento esclusivamente su nozioni attinte da un obsoleto addestramento dell’AI o su ricerche generiche sul web. Questo migliora la qualità delle risposte e riduce il rischio di interpretazioni errate.
 
 Desiderate anche voi consentire alla vostra applicazione di IA di accedere ai metadati I14Y? Vi invitiamo a sperimentare il server MCP della piattaforma I14Y con il vostro GPT preferito. Per farlo, dovete configurare una connessione inserendo l’indirizzo del server I14Y-MCP. Il procedimento è descritto in tedesco nel [manuale I14Y](https://handbook.i14y.admin.ch/de/metadaten_abrufen/mcp/). Inviateci pure i vostri feedback al riguardo: sono molto importanti perché ci permetteranno di migliorare le funzionalità del server MCP.
 
 ## Incontro dei local data steward
 *21.12.2026*
+
+{{< figure src="/img/news/nm4-2026_lds.jpg" alt="Illustrazione dell’incontro dei local data steward" width="125px" class="float-left img-news-thumb" >}}
 
 Non basta descrivere i dati una volta sola: le voci pubblicate sulla piattaforma I14Y devono essere controllate, mantenute e aggiornate regolarmente. L’Ufficio federale della sanità pubblica ha illustrato come fare in occasione dell’incontro dei local data steward, tenutosi il 13 novembre a Berna, un momento di scambio tra esperti su temi relativi all’inventario e all’armonizzazione dei dati. All’incontro sono stati trattati anche altri temi: l’Archivio Federale, insieme al team I14Y, ha illustrato come LINDAS e I14Y interagiscono tra loro. Inoltre, il team I14Y ha mostrato come utilizzare il codice open source della piattaforma.
 
