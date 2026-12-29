@@ -29,7 +29,7 @@ Die erfassten Mapping-Tabellen können jederzeit exportiert werden. Verfügbar s
 
 **CSV:**
 
-```
+```bash
 Source_code_uri,Target_code_uri,Relation_type
 "https://eine.uri/wert1","https://eine.zweite.uri/wert3","skos:narrowMatch"
 "https://eine.uri/wert2","https://eine.zweite.uri/wert1","skos:exactMatch"
