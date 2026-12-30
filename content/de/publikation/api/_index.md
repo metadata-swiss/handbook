@@ -7,7 +7,7 @@ translationKey: i14y-api-partner
 keywords: [I14Y, Interoperabilitätsplattform I14Y, I14Y, Interoperabilität, API, elektronische Schnittstelle, automatisiert, Endpunkte, Swagger, Schweiz]
 ---
 
-Die Interoperabilitätsplattform I14Y bietet zwei elektronische Schnittstellen (APIs) an. Über diese lassen sich sämtliche Funktionen, die auch im Web-Interface verfügbar sind, programmatisch ausführen -- bei Bedarf vollständig automatisiert. Eine API ist insbesondere dann sinnvoll, wenn Metadaten regelmässig in grösseren Mengen abgerufen oder publiziert, Prozesse in bestehende Systeme integriert oder wiederkehrende Aufgaben ohne manuelle Schritte umgesetzt werden sollen.
+Die Interoperabilitätsplattform I14Y bietet zwei elektronische Schnittstellen (APIs) an. Über diese lassen sich zahlreiche Funktionen der Weboberfläche programmatisch ausführen -- bei Bedarf vollständig automatisiert. Eine API ist insbesondere dann sinnvoll, wenn Metadaten regelmässig in grösseren Mengen abgerufen oder publiziert, Prozesse in bestehende Systeme integriert oder wiederkehrende Aufgaben ohne manuelle Schritte umgesetzt werden sollen.
 
 I14Y bietet zwei APIs an: 
 
@@ -22,6 +22,16 @@ Alle Informationen zu den APIs sind unter [https://apiconsole.i14y.admin.ch](htt
 - [Partner API - Swagger UI](https://apiconsole.i14y.admin.ch/partner/v1/index.html)
 
 Weitere Informationen zu den einzelnen Feldern sind im Anhang unter [Eingabefelder](/de/anhang/eingabefelder) zu finden. Wie die Endpunkte praktisch genutzt werden können, wird in den Tutorials im [I14Y-Github-Repository](https://github.com/metadata-swiss/tutorials) gezeigt.
+
+## Möglichkeiten der Partner API
+
+Mit der Partner API können berechtigte Nutzende Metadaten zu Datensätzen, elektronischen Schnittstellen, Behördenleistungen, Konzepten und Mapping-Tabellen verwalten. Je nach Objekttyp und Berechtigung stehen insbesondere folgende Aktionen zur Verfügung:
+
+- Metadaten suchen und abrufen, neue Einträge erstellen sowie bestehende Einträge bearbeiten oder löschen.
+- Publikationsniveau und Registrierungsstatus vorschlagen oder setzen.
+- Datensatzstrukturen, Codelisteneinträge und Zuordnungen von Mapping-Tabellen importieren oder exportieren.
+
+Welche Aktionen im Einzelfall zulässig sind, hängt unter anderem von den Berechtigungen und dem Status des Eintrags ab. Die vollständige Übersicht über Endpunkte, Parameter und Datenmodelle finden Sie in der [Partner API - Swagger UI](https://apiconsole.i14y.admin.ch/partner/v1/index.html).
 
 ## Authentifizierung
 
@@ -64,8 +74,8 @@ Das folgende Beispiel zeigt einen API-Aufruf mit einem User-Agent als CURL-Befeh
 **CURL:**
 
 ```bash
-curl -X GET "https://api.i14y.admin.ch/partner/v1/datasets/BUILDING_DWELLING_MASTER_DATA" \
-  -H "Authorization: Bearer <ACCESS_TOKEN>" \
+curl -X GET "https://api.i14y.admin.ch/api/partner/v1/datasets/BUILDING_DWELLING_MASTER_DATA" \
+  -H "Authorization: <ACCESS_TOKEN>" \
   -H "User-Agent: DataPortalSync/1.2 (i14y; contact: i14y@bfs.admin.ch)" \
   -H "Accept: application/json"
 ```
@@ -75,13 +85,66 @@ curl -X GET "https://api.i14y.admin.ch/partner/v1/datasets/BUILDING_DWELLING_MAS
 ```python
 import requests
 
-url = "https://api.i14y.admin.ch/partner/v1/datasets/BUILDING_DWELLING_MASTER_DATA"
+url = "https://api.i14y.admin.ch/api/partner/v1/datasets/BUILDING_DWELLING_MASTER_DATA"
 
 headers = {
-    "Authorization": "Bearer <ACCESS_TOKEN>",
+    "Authorization": "<ACCESS_TOKEN>",
     "User-Agent": "DataPortalSync/1.2 (i14y; contact: i14y@bfs.admin.ch)",
     "Accept": "application/json"
 }
 
 response = requests.get(url, headers=headers)
 ```
+
+## Beispiel: Datensatz erfassen und öffentlich publizieren
+
+Das folgende Beispiel erstellt einen Datensatz in der Produktionsumgebung, setzt dessen Registrierungsstatus auf «Recorded» und anschliessend das Publikationsniveau auf «Public». Dazu benötigen Sie die entsprechenden Berechtigungen, also mindestens die Rolle _Local Data Steward_. Beachten Sie, dass der Eintrag dadurch öffentlich zugänglich wird.
+
+Voraussetzungen sind die Python-Bibliothek [requests](https://requests.readthedocs.io/), ein für die gewählte Umgebung gültiges Token mit den nötigen Berechtigungen und eine Datei `dataset_data.json` in UTF-8-Kodierung mit den Metadaten im Eingabeformat der Partner API, einschliesslich des umschliessenden `data`-Objekts. Das Datenmodell und die erforderlichen Felder sind in Swagger unter `POST /datasets` dokumentiert. Zur Orientierung können Sie einen bestehenden Datensatz mit `GET /datasets/{id}` abrufen und dessen JSON-Antwort anhand des Eingabeformats anpassen. Hinterlegen Sie das Token inklusive des Präfix' `Bearer` in der Umgebungsvariable `I14Y_TOKEN` und passen Sie den User-Agent an.
+
+```python
+import json
+import os
+
+import requests
+
+base_url = "https://api.i14y.admin.ch/api/partner/v1"
+headers = {
+   "Authorization": f"{os.environ['I14Y_TOKEN']}",
+   "User-Agent": "DataPortalSync/1.0 (MeineOrganisation; contact: kontakt@example.org)",
+   "Accept": "application/json",
+}
+
+with open("dataset_data.json", encoding="utf-8") as file:
+   dataset_data = json.load(file)
+
+# 1. Datensatz erfassen. Die Antwort enthält die ID des neuen Eintrags.
+response = requests.post(
+   f"{base_url}/datasets", headers=headers, json=dataset_data, timeout=30
+)
+response.raise_for_status()
+dataset_id = response.json()
+print(f"Datensatz erstellt: {dataset_id}", flush=True)
+
+# 2. Registrierungsstatus auf Recorded setzen.
+response = requests.put(
+   f"{base_url}/datasets/{dataset_id}/registration-status",
+   headers=headers,
+   params={"status": "Recorded"},
+   timeout=30,
+)
+response.raise_for_status()
+print("Registrierungsstatus auf Recorded gesetzt.")
+
+# 3. Publikationsniveau direkt auf Public setzen.
+response = requests.put(
+   f"{base_url}/datasets/{dataset_id}/publication-level",
+   headers=headers,
+   params={"level": "Public"},
+   timeout=30,
+)
+response.raise_for_status()
+print("Publikationsniveau auf Public gesetzt.")
+```
+
+Falls die Statusänderung oder die öffentliche Publikation fehlschlägt, bleibt der bereits erstellte Datensatz bestehen. Verwenden Sie die ausgegebene ID, um den Eintrag und seinen Status zu prüfen und den fehlgeschlagenen Schritt erneut auszuführen, statt das gesamte Skript erneut zu starten.
